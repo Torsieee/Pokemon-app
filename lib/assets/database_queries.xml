@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<queries>
+
+  <query name="insertPokemon">
+    INSERT INTO my_pokemon (pokemon_id, pokemon_name, image_url, pokemon_type, nickname)
+    VALUES (?, ?, ?, ?, ?)
+  </query>
+
+  <query name="getAllPokemon">
+    SELECT * FROM my_pokemon ORDER BY id DESC
+  </query>
+
+  <query name="getPokemonById">
+    SELECT * FROM my_pokemon WHERE id = ?
+  </query>
+
+  <query name="checkPokemonExists">
+    SELECT COUNT(*) AS total FROM my_pokemon WHERE pokemon_id = ?
+  </query>
+
+  <query name="deletePokemon">
+    DELETE FROM my_pokemon WHERE id = ?
+  </query>
+
+</queries>
